@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+
+html body{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.main{
+    background-color: black;
+}
+.hero{
+    width: 100%;
+    height: 100vh; 
+}
+nav{
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    font-size: 18px;
+    font-family: 'Segoe UI'; 
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+.heading{
+    padding: 12px;
+    margin-top: 150px;
+
+}
+
+.heading h1{
+    color: rgb(174, 174, 174);
+    font-size: 10vw;
+    line-height: .7;
+    margin-left: clamp(3%,30px,45px);
+}
+#secondh1{
+    text-align: right;
+    width: fit-content;
+    margin-left: 220px;
+
+    
+}
+.name{
+    width: 100%;
+    align-items: end;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    padding-right: 45px;  
+}
+.name h4{
+    font-family: 'Segoe UI';     
+    font-weight: 100;
+    font-size: 1.2vw;   
+
+
+}
+
+.heading h6{
+    font-size: 1.2vw;
+    margin-left: 200px;
+    opacity: .7;
+
+}
+.bottom{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Segoe UI';     
+
+    padding: 15px 15px 15px 15px;
+    margin-top: 20vh;
+    background-color: rgb(7, 39, 7);
+}
+.bottom a {
+    text-decoration: none;    
+}
+.bottom a h4{
+    font-weight: 400;
+}
+.secondSection{
+    width: 100%;
+    padding-top: 300px;
+    background-color: black;
+}
+.elem{
+    width: 87%;
+    padding: 3vw 3vw ;
+    padding-right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #888;
+}
+.elem h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+}
+.elem h5{
+    font-weight: 100;
+    font-size: 1.1vw;
+}
+
+.elemlast{
+    border-bottom: 2px solid #888;
+}
+.third{
+    width: 100%;
+    height: 80%;
+    background-color: black;
+    padding-top: 200px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.photo{
+    width: 45%;
+    display: flex;
+    justify-content: end;
+    padding-right: 5vw;
+
+}
+.intro{
+    display: flex;
+    flex-wrap: wrap;
+    width: 55%;
+    padding: 2vw 10vw 0 0 ;
+    font-size: 1.4vw;
+    text-align: justify;
+}
+.intro h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+.intro p{
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: .5;
+    font-weight: 100;
+    font-size: 1.2vw;
+    margin-bottom: 10px;
+
+}
+.intro a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1vw;
+    padding: 6px 14px;
+    background-color: transparent;
+    border: 1px solid #888;
+    border-radius: 15px;
+    text-align: end;
+}
+.insidepic{
+    width: 19vw;
+    height: 19vw;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1.5px solid white
+}
+.insidepic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.subscribe{
+    width: 100%;
+    padding: 30px 40px ;
+    padding-top: 90px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.subscribe h6{
+    text-transform: uppercase;
+    opacity: .5;
+    font-weight: 100;
+    font-size: 1.2vw;
+}
+.subscribe h5{
+    text-transform: uppercase;
+    font-size: 1.1vw;
+    font-weight: 100;
+}
+
+.footer{
+    width: 100%;
+    height: 20%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1vw;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 30px;
+    align-items: end;
+}
+
+
+
+.left{
+    display: flex;
+    gap: 20px;
+
+}
+.left h5{
+    font-weight: 100;
+}
+
+.right{
+    display: flex;
+    gap: 30px;
+}
+.right h5{
+    font-weight: 100;
+}
+
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+}
+
+.bounding .boundingelem{
+    transform: translateY(100%);
+    color: white;
+}
+
+ .cursor{
+    position: fixed;
+    width: 5%;
+    height:5vw;
+    background-color: rgb(72, 159, 54);
+    border-radius: 50%;
+    mix-blend-mode: difference;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.8s;
+    z-index: 50;
+} 
+
